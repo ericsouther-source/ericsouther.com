@@ -543,6 +543,9 @@ window.CV = {
       id: "artist-built-tools",
       label: "ARTIST BUILT TOOLS",
       entries: [
+        { y: "2026", t: "Slitscan POP & SOP, Video Instrument, Custom POP & SOP, created by Eric Souther", d: "published and distributed online at Philosophical Tools, patreon.com/philosophicaltools, released November 2026." },
+        { y: "2026", t: "Coil, Video Instrument, Modular TOX and Custom TOP, created by Eric Souther", d: "published and distributed online at Philosophical Tools, patreon.com/philosophicaltools, released October 2026." },
+        { y: "2026", t: "Bits, Video Instrument, Modular TOX and Custom TOP, created by Eric Souther", d: "published and distributed online at Philosophical Tools, patreon.com/philosophicaltools, released September 2026." },
         { y: "2026", t: "Mosh, Video Instrument, Modular TOX, created by Eric Souther", d: "published and distributed online at Philosophical Tool, patreon.com/philosophicaltools, releases August 2026." },
         { y: "2026", t: "Buffer POP & SOP, Video Instrument, Modular TOX, created by Eric Souther", d: "published and distributed online at Philosophical Tool, patreon.com/philosophicaltools, releases July 2026." },
         { y: "2026", t: "Flow, Video Instrument, Modular TOX, created by Eric Souther", d: "published and distributed online at Philosophical Tool, patreon.com/philosophicaltools, releases June 2026." },
