@@ -54,6 +54,7 @@ window.CV = {
       label: "SELECTED GROUP EXHIBITIONS, SCREENINGS, & PERFORMANCES",
       entries: [
         { y: "2026", u: "https://www.fotogeniafilmfestival.org/officialselection", t: "Festival Fotogenia, 8th Annual, Posgrado en Artes y Diseño, National Autonomous University of Mexico", d: "November 20 to 28, 2026, Mexico City, Mexico." },
+        { y: "2026", u: "https://www.image-play.com.pt/copia-de-viii-edicao-viii-edition/", t: "IMAGE PLAY, International Video Art Festival, 8th Edition", d: "the gleaners, and: ritual for signaled bodies, Official Selection (Session 3), Collaboration with Benjamin Rosenthal, curated by Hernando Urrutia, November 26, 2026, Portugal (online)." },
         { y: "2026", t: "Time Fest, The Queen Theatre", d: "Collaboration with Kelsey Paschich, November 5 to 7, 2026, Bryan, TX." },
         { y: "2026", t: "Landscape, Apparently, Ferris State University's Kendall College of Art and Design, ArtPrize", d: "Curated by Michele Bosak, August 31 to October 24, 2026, Grand Rapids, MI." },
         { y: "2026", t: "LUFF, Lausanne Underground Film & Music Festival, 25th Edition, Casino de Montbenon", d: "Special Edition, Collaboration with Benjamin Rosenthal, October 14 to 18, 2026, Lausanne, Switzerland." },
