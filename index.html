@@ -437,6 +437,11 @@
   .tool-pillar strong{font-size:17px;font-weight:500;letter-spacing:-.01em}
   .tool-pillar p{grid-column:2;margin:0;color:var(--ink-dim);font-size:13px;line-height:1.55;max-width:30ch}
   .tool-pillar:hover{color:var(--accent);border-color:var(--accent)}
+  .mutate-feature{margin-top:18px;padding:clamp(20px,4vw,42px);background:var(--plate);border:1px solid var(--line);display:grid;grid-template-columns:1fr minmax(0,1.15fr);align-items:center;gap:clamp(22px,4vw,54px)}
+  .mutate-art{display:block;width:100%;height:auto;background:#151818;border-radius:2px}
+  .mutate-feature .para{margin-bottom:12px}
+  .mutate-feature .patreon{margin-top:10px}
+  @media(max-width:720px){.mutate-feature{grid-template-columns:1fr}.mutate-feature .para{max-width:none}}
   .tool-disclosure{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:20px}
   .tool-disclosure summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:14px 0;
     font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;color:var(--ink)}
@@ -684,6 +689,29 @@
         <a class="tool-pillar" href="#tool-tutorials"><span class="tp-no">03</span><strong>TUTORIALS &amp; COMMUNITY</strong><p>Shared tools and techniques for experimental media artists.</p></a>
       </nav>
 
+      <section class="news-group" id="tool-mutate" aria-labelledby="mutate-heading">
+        <div class="sec-head" style="padding:24px 0 0"><h2 id="mutate-heading">MUTATE~</h2><span class="idx">BROWSER-BASED SPATIAL SOUND INSTRUMENT</span></div>
+        <div class="mutate-feature">
+          <div>
+            <p class="para">I built Mutate~ to follow what happens when one sound becomes a family. Plant a recording as a seed and listen as Grow makes new variations, leaving each one on a map you can return to and play.</p>
+            <p class="para">Draw how a sound moves in space, sequence the branches into patterns, or layer them in Arrange. I brought part of that process into TouchDesigner as <a href="https://www.patreon.com/PhilosophicalTools/posts/grow-chop-grow-177263105" target="_blank" rel="noopener"><u>Grow CHOP</u></a>, a Philosophical Tools instrument for mutating incoming audio as you play.</p>
+            <a class="patreon" href="https://mutate.audio/?room=mutate" target="_blank" rel="noopener">PLAY MUTATE~ ↗</a>
+          </div>
+          <svg class="mutate-art" viewBox="0 0 660 370" aria-hidden="true" focusable="false">
+            <defs>
+              <pattern id="mutateDots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.8" fill="#bacab8" opacity=".22"/></pattern>
+              <radialGradient id="mutateGlow"><stop stop-color="#284338"/><stop offset="1" stop-color="#151818"/></radialGradient>
+            </defs>
+            <rect width="660" height="370" fill="url(#mutateGlow)"/>
+            <rect width="660" height="370" fill="url(#mutateDots)"/>
+            <g fill="none" stroke="#accdba" opacity=".45"><circle cx="365" cy="167" r="110"/><ellipse cx="365" cy="167" rx="110" ry="44"/><ellipse cx="365" cy="167" rx="46" ry="110"/><path d="M255 167h220m-110-110v220"/></g>
+            <g fill="none" stroke="#e8d77d" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2 5"><path d="M84 221C145 239 155 201 211 203S266 225 295 199 335 104 395 102 479 180 436 206 359 179 390 157 452 128 526 175 550 225 598 214"/><path d="M211 203q49 6 77-57t86-35m62 95q44 48 97 40t48-23"/></g>
+            <g fill="#e8d77d"><circle cx="84" cy="221" r="4"/><circle cx="211" cy="203" r="4"/><circle cx="395" cy="102" r="4"/><circle cx="436" cy="206" r="4"/><circle cx="598" cy="214" r="4"/></g>
+            <g font-family="monospace" letter-spacing="3" fill="#e4e8db"><text x="31" y="39" font-size="11">ONE SOUND / MANY DESCENDANTS</text><text x="30" y="333" font-size="30">MUTATE~</text><text x="629" y="333" text-anchor="end" font-size="11">ERIC SOUTHER</text></g>
+          </svg>
+        </div>
+      </section>
+
       <div class="news-group" id="tool-research">
         <div class="sec-head" style="padding:34px 0 16px"><h2>TOUCHDESIGNER TUTORIALS AND TOOLS FOR EXPERIMENTAL MEDIA ARTS</h2></div>
         <div class="hist">
@@ -698,15 +726,15 @@
       </div>
 
       <div class="news-group">
-        <div class="sec-head" style="padding:34px 0 16px"><h2>MODULAR TOX OVERVIEWS</h2><span class="idx" id="toxCount"></span></div>
-        <p class="sec-note">The instruments. Each TOX is a modular component built for TouchDesigner and made to be played, in the lineage of artist-built video tools.</p>
-        <details class="tool-disclosure"><summary>BROWSE THE COMPLETE INSTRUMENT INDEX</summary><div class="feed-grid" id="toxFeed"></div><a class="feed-live" href="https://www.patreon.com/collection/680746" target="_blank" rel="noopener"><span>COMPLETE MODULAR TOX COLLECTION</span><span>LIVE ON PATREON ↗</span></a></details>
+        <div class="sec-head" style="padding:34px 0 16px"><h2>TOUCHDESIGNER INSTRUMENT OVERVIEWS</h2><span class="idx" id="toxCount"></span></div>
+        <p class="sec-note">Walkthroughs of my modular components and custom operators for TouchDesigner. The instruments are made to be played, in the lineage of artist-built video tools.</p>
+        <details class="tool-disclosure" open><summary>BROWSE THE COMPLETE INSTRUMENT INDEX</summary><div class="feed-grid" id="toxFeed"></div><a class="feed-live" href="https://www.patreon.com/collection/680746" target="_blank" rel="noopener"><span>COMPLETE MODULAR TOX COLLECTION</span><span>LIVE ON PATREON ↗</span></a></details>
       </div>
 
       <div class="news-group" id="tool-tutorials">
         <div class="sec-head" style="padding:34px 0 16px"><h2>TD FOR VIDEO ARTISTS</h2><span class="idx" id="tdCount"></span></div>
         <p class="sec-note">A tutorial series for artists coming to TouchDesigner from video. Listed in the order they were published. Only Parts 17 and 18 carry a number on Vimeo, so the rest are shown by title. Downloads and project files are on <a href="https://www.patreon.com/c/PhilosophicalTools" target="_blank" rel="noopener">Patreon</a>.</p>
-        <details class="tool-disclosure"><summary>BROWSE THE COMPLETE TUTORIAL INDEX</summary><div class="feed-grid" id="tdFeed"></div><a class="feed-live" href="https://www.patreon.com/collection/674230" target="_blank" rel="noopener"><span>COMPLETE TD FOR VIDEO ARTISTS COLLECTION</span><span>LIVE ON PATREON ↗</span></a></details>
+        <details class="tool-disclosure" open><summary>BROWSE THE COMPLETE TUTORIAL INDEX</summary><div class="feed-grid" id="tdFeed"></div><a class="feed-live" href="https://www.patreon.com/collection/674230" target="_blank" rel="noopener"><span>COMPLETE TD FOR VIDEO ARTISTS COLLECTION</span><span>LIVE ON PATREON ↗</span></a></details>
       </div>
 
       <div class="news-group">
@@ -1135,6 +1163,10 @@
     {id:"1206982795", t:"Part 18: Techniques for Mixing Images", d:899, th:"https://i.vimeocdn.com/video/2175976597-813b2bdb685a7b979d01143c62992e35f22e1755eb165ae16f4c7b93bf22a904-d_640?region=us"}
   ];
   var toxSeries = [
+    {t:"Grow CHOP: Grow sound while you play", url:"https://www.patreon.com/PhilosophicalTools/posts/grow-chop-grow-177263105", meta:"AUDIO CHOP · PATREON"},
+    {t:"Slitscan POP | SOP Overview", url:"https://www.patreon.com/PhilosophicalTools/posts/slitscan-pop-sop-175163306", meta:"POP / SOP · PATREON"},
+    {t:"Coil Overview", url:"https://www.patreon.com/PhilosophicalTools/posts/coil-overview-171161825", meta:"TOX / TOP · PATREON"},
+    {t:"Bits Overview", url:"https://www.patreon.com/PhilosophicalTools/posts/bits-overview-168255804", meta:"TOX / TOP · PATREON"},
     {id:"1214646028", t:"Mosh TOP Overview", d:1162, th:"https://i.vimeocdn.com/video/2185633260-f9e6be924f01b89cb6c3b99b59e291db67abcbeb10fa60548b0b0d62ab717bb8-d_640?region=us"},
     {id:"1206972251", t:"Flow TOP Overview", d:242, th:"https://i.vimeocdn.com/video/2175976720-84c46a9027b52e447fff34e3a35aa6b4ea09b690dee4b46843dee7fcf8222c1e-d_640?region=us"},
     {id:"1197485761", t:"Buffer SOP + POP Overview", d:654, th:"https://i.vimeocdn.com/video/2163828982-7d4c8ff2c685c417cfe584cb25774bf8e42fbc3b1ea8d598bef4db8b27ba6971-d_640?region=us"},
@@ -1365,7 +1397,7 @@
   tdSeries.forEach(function(v){ tdFeed.appendChild(toolCard(v)); });
   toxSeries.forEach(function(v){ toxFeed.appendChild(toolCard(v)); });
   document.getElementById("tdCount").textContent = tdSeries.length+" TUTORIALS";
-  document.getElementById("toxCount").textContent = toxSeries.length+" INSTRUMENTS";
+  document.getElementById("toxCount").textContent = toxSeries.length+" OVERVIEWS";
 
   var suiteEl=document.getElementById("suite");
   suite.forEach(function(s){
