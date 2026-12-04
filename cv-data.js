@@ -543,6 +543,8 @@ window.CV = {
       id: "artist-built-tools",
       label: "ARTIST BUILT TOOLS",
       entries: [
+        { y: "2026", t: "Grow CHOP, Audio Instrument, Custom CHOP for TouchDesigner, created by Eric Souther", d: "A real-time tool for mutating incoming audio and evolving loops. Published and distributed through Philosophical Tools, December 2026.", u: "https://www.patreon.com/PhilosophicalTools/posts/grow-chop-grow-177263105" },
+        { y: "2026", t: "Mutate~, Browser-Based Spatial Sound Instrument, created by Eric Souther", d: "An instrument for evolving sound lineages, drawing spatial motion, sequencing, and arranging. Released online at mutate.audio, December 2026.", u: "https://mutate.audio/" },
         { y: "2026", t: "Slitscan POP & SOP, Video Instrument, Custom POP & SOP, created by Eric Souther", d: "published and distributed online at Philosophical Tools, patreon.com/philosophicaltools, released November 2026." },
         { y: "2026", t: "Coil, Video Instrument, Modular TOX and Custom TOP, created by Eric Souther", d: "published and distributed online at Philosophical Tools, patreon.com/philosophicaltools, released October 2026." },
         { y: "2026", t: "Bits, Video Instrument, Modular TOX and Custom TOP, created by Eric Souther", d: "published and distributed online at Philosophical Tools, patreon.com/philosophicaltools, released September 2026." },
