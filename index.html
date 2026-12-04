@@ -438,7 +438,9 @@
   .tool-pillar p{grid-column:2;margin:0;color:var(--ink-dim);font-size:13px;line-height:1.55;max-width:30ch}
   .tool-pillar:hover{color:var(--accent);border-color:var(--accent)}
   .mutate-feature{margin-top:18px;padding:clamp(20px,4vw,42px);background:var(--plate);border:1px solid var(--line);display:grid;grid-template-columns:1fr minmax(0,1.15fr);align-items:center;gap:clamp(22px,4vw,54px)}
-  .mutate-art{display:block;width:100%;height:auto;background:#151818;border-radius:2px}
+  .mutate-film{width:100%;max-width:480px;margin:0;justify-self:center}
+  .mutate-film video{display:block;width:100%;height:auto;aspect-ratio:1;background:#05090c;border-radius:2px}
+  .mutate-film figcaption{font:10px/1.6 var(--mono);color:var(--ink-dim);letter-spacing:.08em;margin-top:9px}
   .mutate-feature .para{margin-bottom:12px}
   .mutate-feature .patreon{margin-top:10px}
   @media(max-width:720px){.mutate-feature{grid-template-columns:1fr}.mutate-feature .para{max-width:none}}
@@ -697,18 +699,13 @@
             <p class="para">Draw how a sound moves in space, sequence the branches into patterns, or layer them in Arrange. I brought part of that process into TouchDesigner as <a href="https://www.patreon.com/PhilosophicalTools/posts/grow-chop-grow-177263105" target="_blank" rel="noopener"><u>Grow CHOP</u></a>, a Philosophical Tools instrument for mutating incoming audio as you play.</p>
             <a class="patreon" href="https://mutate.audio/?room=mutate" target="_blank" rel="noopener">PLAY MUTATE~ ↗</a>
           </div>
-          <svg class="mutate-art" viewBox="0 0 660 370" aria-hidden="true" focusable="false">
-            <defs>
-              <pattern id="mutateDots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.8" fill="#bacab8" opacity=".22"/></pattern>
-              <radialGradient id="mutateGlow"><stop stop-color="#284338"/><stop offset="1" stop-color="#151818"/></radialGradient>
-            </defs>
-            <rect width="660" height="370" fill="url(#mutateGlow)"/>
-            <rect width="660" height="370" fill="url(#mutateDots)"/>
-            <g fill="none" stroke="#accdba" opacity=".45"><circle cx="365" cy="167" r="110"/><ellipse cx="365" cy="167" rx="110" ry="44"/><ellipse cx="365" cy="167" rx="46" ry="110"/><path d="M255 167h220m-110-110v220"/></g>
-            <g fill="none" stroke="#e8d77d" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2 5"><path d="M84 221C145 239 155 201 211 203S266 225 295 199 335 104 395 102 479 180 436 206 359 179 390 157 452 128 526 175 550 225 598 214"/><path d="M211 203q49 6 77-57t86-35m62 95q44 48 97 40t48-23"/></g>
-            <g fill="#e8d77d"><circle cx="84" cy="221" r="4"/><circle cx="211" cy="203" r="4"/><circle cx="395" cy="102" r="4"/><circle cx="436" cy="206" r="4"/><circle cx="598" cy="214" r="4"/></g>
-            <g font-family="monospace" letter-spacing="3" fill="#e4e8db"><text x="31" y="39" font-size="11">ONE SOUND / MANY DESCENDANTS</text><text x="30" y="333" font-size="30">MUTATE~</text><text x="629" y="333" text-anchor="end" font-size="11">ERIC SOUTHER</text></g>
-          </svg>
+          <figure class="mutate-film">
+            <video controls playsinline preload="none" width="1080" height="1080" poster="/toolmaking/media/mutate-afterglow.jpg" aria-label="Afterglow, a one-minute Mutate~ sound study">
+              <source src="/toolmaking/media/mutate-afterglow.mp4" type="video/mp4">
+              <a href="/toolmaking/media/mutate-afterglow.mp4">Watch Afterglow (MP4)</a>
+            </video>
+            <figcaption>AFTERGLOW · MUTATE~ STUDY 01 · 1 MIN · BINAURAL, HEADPHONES RECOMMENDED</figcaption>
+          </figure>
         </div>
       </section>
 
