@@ -461,6 +461,7 @@ window.CV = {
       id: "invited-talks",
       label: "INVITED TALKS",
       entries: [
+        { y: "2026", t: "Frequencies of Deep Time, Artist Talk, Central Michigan University", d: "Opperman Auditorium, Park Library, October 22, 2026, Mount Pleasant, MI.", u: "https://www.cmich.edu/events/2026/10/22/cmu-events/frequencies-of-deep-time-artist-talk-reception", newsKind: "ARTIST TALK" },
         { y: "2026", t: "Lecture-Presentation, Kalamazoo Art League, Kalamazoo Institute of Arts, \"Kinetic Imaging: New Materialism, Anthropology, Ritual, Deep Time and Toolmaking\"", d: "May 13, 2026, Kalamazoo, MI." },
         { y: "2026", t: "Lecture-Presentation, Break It Down | Make it Better, annual professional development conferences, 12th Annual, \"Leveraging Artist Documentation: Tips and Tricks\"", d: "Organized by Avenue for the Arts, March 20 to 21, 2026, Grand Rapids, MI." },
         { y: "2026", t: "Lecture-Presentation, PLASMA Lecture Series, \"Signal Processing | Philosophical Tools\", Department of Media Study, State University of New York at Buffalo", d: "February 2, 2026, Buffalo, NY." },
@@ -674,6 +675,7 @@ window.CV = {
       id: "wmu-experiential",
       label: "WMU | EXPERIENTIAL LEARNING & CURRICULAR INNOVATION",
       entries: [
+        { y: "2026", t: "Suffusion, Student Exhibition, Kalamazoo Valley Museum", d: "360-degree video projection in the Planetarium, December 10, 2026, Kalamazoo, MI." },
         { y: "2025", t: "New Horizons, Student Exhibition, Kalamazoo Valley Museum, 360 video projection in the Planetarium", d: "December 4, 2025, Kalamazoo, MI." },
         { y: "2025", t: "Projected Ecologies, Student Exhibition, Frostic School of Art, Sculpture 1 & Projection Mapping Collaboration", d: "October 24 to 26, 2025, Kalamazoo, MI." },
         { y: "2025", t: "Architectural Projections, Student Exhibition, Prairie Ronde, Architectural Projection Mapping", d: "November 20, 2025, Vicksburg, MI." },

@@ -651,7 +651,11 @@
   <section class="view" id="view-news">
     <div class="page" style="max-width:1320px">
       <div class="sec-head"><h1>NEWS</h1><span class="idx" id="newsToday"></span></div>
-      <div class="news-group">
+      <div class="news-group" id="newsCurrentGroup" hidden>
+        <div class="sec-head" style="padding:0 0 14px"><h2 style="color:var(--accent)">CURRENT</h2><span class="idx" id="currentCount"></span></div>
+        <ul class="news-list" id="newsCurrent"></ul>
+      </div>
+      <div class="news-group" id="newsUpcomingGroup">
         <div class="sec-head" style="padding:0 0 14px"><h2 style="color:var(--accent)">UPCOMING</h2><span class="idx" id="upCount"></span></div>
         <ul class="news-list" id="newsUp"></ul>
       </div>
@@ -785,7 +789,7 @@
     </div>
   </footer>
 
-<script src="cv-data.js"></script>
+<script src="cv-data.js?v=20261204-cv-audit"></script>
 <script src="work-assets.js"></script>
 <script>
 (function(){
@@ -1344,7 +1348,7 @@
   function recentNewsFromCV(now,limit){
     var year=String(now.getFullYear()), entries=[];
     ["solo-two-person","selected-group","curation"].forEach(function(id){ entries=entries.concat(cvSection(id)); });
-    entries=entries.concat(cvSection("catalogs-press-publications").filter(function(entry){ return entry.newsKind==="PRESS"; }));
+    entries=entries.concat(cvSection("catalogs-press-publications").filter(function(entry){ return entry.newsKind==="PRESS"; }),cvSection("invited-talks").filter(function(entry){ return entry.newsKind==="ARTIST TALK"; }));
     return entries.map(function(entry){ return {entry:entry,dates:cvDateInfo(entry)}; })
       .filter(function(x){ return x.entry.y===year && x.dates && x.dates.end<now; })
       .sort(function(a,b){ return b.dates.end-a.dates.end; })
@@ -1357,8 +1361,23 @@
       .slice(0,limit)
       .map(function(entry){ return {when:entry.y,t:entry.t,v:entry.d,loc:"",link:"",kind:"GRANT"}; });
   }
+  function scheduleNews(entries,day){
+    var current=[],upcoming=[];
+    entries.forEach(function(x){
+      var start=new Date(x.d+"T00:00:00"), end=new Date((x.end||x.d)+"T23:59:59");
+      if(!Number.isFinite(+start)||!Number.isFinite(+end)||end<start) return;
+      if(start>day) upcoming.push(x);
+      else if(end>=day) current.push(x);
+    });
+    return {current:current,upcoming:upcoming};
+  }
   var today=new Date(); today.setHours(0,0,0,0);
-  var up=upcomingNews.filter(function(x){ return new Date((x.end||x.d)+"T23:59:59")>=today; });
+  var schedule=scheduleNews(upcomingNews,today), up=schedule.upcoming, current=schedule.current;
+  var currentGroup=document.getElementById("newsCurrentGroup"), upcomingGroup=document.getElementById("newsUpcomingGroup");
+  currentGroup.hidden=!current.length;
+  upcomingGroup.hidden=!up.length&&current.length>0;
+  current.forEach(function(x){ document.getElementById("newsCurrent").appendChild(newsRow(x,false)); });
+  document.getElementById("currentCount").textContent=current.length+" ON VIEW";
   var past=recentNewsFromCV(today,10), awards=recentGrantsFromCV(3);
   up.sort(function(a,b){ return a.d<b.d?-1:1; });
   var upEl=document.getElementById("newsUp"), pastEl=document.getElementById("newsPast"), awEl=document.getElementById("newsAwards");
