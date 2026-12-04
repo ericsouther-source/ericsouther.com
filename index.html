@@ -436,7 +436,6 @@
   .tool-pillar .tp-no{font-family:var(--mono);font-size:10px;color:var(--accent)}
   .tool-pillar strong{font-size:17px;font-weight:500;letter-spacing:-.01em}
   .tool-pillar p{grid-column:2;margin:0;color:var(--ink-dim);font-size:13px;line-height:1.55;max-width:30ch}
-  .tool-related{margin-top:22px;padding-bottom:2px}.tool-related p{max-width:65ch}
   .tool-pillar:hover{color:var(--accent);border-color:var(--accent)}
   .mutate-feature{margin-top:18px;padding:clamp(20px,4vw,42px);background:var(--plate);border:1px solid var(--line);display:grid;grid-template-columns:1fr minmax(0,1.15fr);align-items:center;gap:clamp(22px,4vw,54px)}
   .mutate-film{width:100%;max-width:480px;margin:0;justify-self:center}
@@ -692,6 +691,31 @@
         <a class="tool-pillar" href="#tool-tutorials"><span class="tp-no">03</span><strong>TUTORIALS &amp; COMMUNITY</strong><p>Shared tools and techniques for experimental media artists.</p></a>
       </nav>
 
+      <div class="news-group" id="tool-research">
+        <div class="sec-head" style="padding:34px 0 16px"><h2>TOUCHDESIGNER TUTORIALS AND TOOLS FOR EXPERIMENTAL MEDIA ARTS</h2></div>
+        <div class="hist">
+          <p class="para">In the late 1960s and early 1970s, a generation of artists and engineers began building their own video instruments; analog circuits modeled on the modular logic of audio synthesizers like the Moog, but for video. Unlike the closed, industrial tools of broadcast television, these devices were open systems that invited experimentation, happy accidents, and entirely new ways of seeing the electronic image. Out of this excitement around a new frontier, organizations emerged that focused on building community, developing artist-built tools, and providing access to facilities and equipment that would otherwise be out of reach. The Experimental Television Center in Owego, New York, the National Center for Experiments in Television in San Francisco, and the Electronic Visualization Laboratory in Chicago all became vital hubs for this work, helping not only to launch the careers of pioneers like Nam June Paik, Woody and Steina Vasulka, and Gary Hill, but also creating rich environments where artists and engineers collaborated to build new instruments and processes that worked modularly, giving artists the flexibility to find hybrid forms and push the boundaries of the moving image.</p>
+          <p class="para">The instruments at the center of this research cannot truly be replicated. Their phenomena emerged from discrete analog circuits that produced phenomena unique to CRT televisions, NTSC signals, and vector-based displays, systems that are irreducibly physical and historical. Rather than imitation, this project looks closely at historical signal flows and uses contemporary software to develop new visual vocabularies that honor that lineage while pushing into new territories.</p>
+        </div>
+      </div>
+
+      <div class="news-group" id="tool-instruments">
+        <div class="sec-head" style="padding:34px 0 16px"><h2>TOX SUITE</h2><span class="idx">THREE VOLUMES</span></div>
+        <div class="suite" id="suite"></div>
+      </div>
+
+      <div class="news-group">
+        <div class="sec-head" style="padding:34px 0 16px"><h2>TOUCHDESIGNER INSTRUMENT OVERVIEWS</h2><span class="idx" id="toxCount"></span></div>
+        <p class="sec-note">Walkthroughs of my modular components and custom operators for TouchDesigner. The instruments are made to be played, in the lineage of artist-built video tools.</p>
+        <details class="tool-disclosure"><summary>BROWSE THE COMPLETE INSTRUMENT INDEX</summary><div class="feed-grid" id="toxFeed"></div><a class="feed-live" href="https://www.patreon.com/collection/680746" target="_blank" rel="noopener"><span>COMPLETE MODULAR TOX COLLECTION</span><span>LIVE ON PATREON ↗</span></a></details>
+      </div>
+
+      <div class="news-group" id="tool-tutorials">
+        <div class="sec-head" style="padding:34px 0 16px"><h2>TD FOR VIDEO ARTISTS</h2><span class="idx" id="tdCount"></span></div>
+        <p class="sec-note">A tutorial series for artists coming to TouchDesigner from video. Listed in the order they were published. Only Parts 17 and 18 carry a number on Vimeo, so the rest are shown by title. Downloads and project files are on <a href="https://www.patreon.com/c/PhilosophicalTools" target="_blank" rel="noopener">Patreon</a>.</p>
+        <details class="tool-disclosure"><summary>BROWSE THE COMPLETE TUTORIAL INDEX</summary><div class="feed-grid" id="tdFeed"></div><a class="feed-live" href="https://www.patreon.com/collection/674230" target="_blank" rel="noopener"><span>COMPLETE TD FOR VIDEO ARTISTS COLLECTION</span><span>LIVE ON PATREON ↗</span></a></details>
+      </div>
+
       <section class="news-group" id="tool-mutate" aria-labelledby="mutate-heading">
         <div class="sec-head" style="padding:24px 0 0"><h2 id="mutate-heading">MUTATE~</h2><span class="idx">BROWSER-BASED SPATIAL SOUND INSTRUMENT</span></div>
         <div class="mutate-feature">
@@ -709,32 +733,6 @@
           </figure>
         </div>
       </section>
-
-      <div class="news-group" id="tool-research">
-        <div class="sec-head" style="padding:34px 0 16px"><h2>TOUCHDESIGNER TUTORIALS AND TOOLS FOR EXPERIMENTAL MEDIA ARTS</h2></div>
-        <div class="hist">
-          <p class="para">In the late 1960s and early 1970s, a generation of artists and engineers began building their own video instruments; analog circuits modeled on the modular logic of audio synthesizers like the Moog, but for video. Unlike the closed, industrial tools of broadcast television, these devices were open systems that invited experimentation, happy accidents, and entirely new ways of seeing the electronic image. Out of this excitement around a new frontier, organizations emerged that focused on building community, developing artist-built tools, and providing access to facilities and equipment that would otherwise be out of reach. The Experimental Television Center in Owego, New York, the National Center for Experiments in Television in San Francisco, and the Electronic Visualization Laboratory in Chicago all became vital hubs for this work, helping not only to launch the careers of pioneers like Nam June Paik, Woody and Steina Vasulka, and Gary Hill, but also creating rich environments where artists and engineers collaborated to build new instruments and processes that worked modularly, giving artists the flexibility to find hybrid forms and push the boundaries of the moving image.</p>
-          <p class="para">The instruments at the center of this research cannot truly be replicated. Their phenomena emerged from discrete analog circuits that produced phenomena unique to CRT televisions, NTSC signals, and vector-based displays, systems that are irreducibly physical and historical. Rather than imitation, this project looks closely at historical signal flows and uses contemporary software to develop new visual vocabularies that honor that lineage while pushing into new territories.</p>
-        </div>
-      </div>
-
-      <div class="news-group" id="tool-instruments">
-        <div class="sec-head" style="padding:34px 0 16px"><h2>TOX SUITE</h2><span class="idx">THREE VOLUMES</span></div>
-        <div class="suite" id="suite"></div>
-      </div>
-
-      <div class="news-group">
-        <div class="sec-head" style="padding:34px 0 16px"><h2>TOUCHDESIGNER INSTRUMENT OVERVIEWS</h2><span class="idx" id="toxCount"></span></div>
-        <p class="sec-note">Walkthroughs of my modular components and custom operators for TouchDesigner. The instruments are made to be played, in the lineage of artist-built video tools.</p>
-        <details class="tool-disclosure" open><summary>BROWSE THE COMPLETE INSTRUMENT INDEX</summary><div class="feed-grid" id="toxFeed"></div><a class="feed-live" href="https://www.patreon.com/collection/680746" target="_blank" rel="noopener"><span>COMPLETE MODULAR TOX COLLECTION</span><span>LIVE ON PATREON ↗</span></a></details>
-      </div>
-
-      <div class="news-group" id="tool-tutorials">
-        <div class="sec-head" style="padding:34px 0 16px"><h2>TD FOR VIDEO ARTISTS</h2><span class="idx" id="tdCount"></span></div>
-        <p class="sec-note">A tutorial series for artists coming to TouchDesigner from video. Listed in the order they were published. Only Parts 17 and 18 carry a number on Vimeo, so the rest are shown by title. Downloads and project files are on <a href="https://www.patreon.com/c/PhilosophicalTools" target="_blank" rel="noopener">Patreon</a>.</p>
-        <details class="tool-disclosure" open><summary>BROWSE THE COMPLETE TUTORIAL INDEX</summary><div class="feed-grid" id="tdFeed"></div><a class="feed-live" href="https://www.patreon.com/collection/674230" target="_blank" rel="noopener"><span>COMPLETE TD FOR VIDEO ARTISTS COLLECTION</span><span>LIVE ON PATREON ↗</span></a></details>
-        <a class="tool-pillar tool-related" href="#tool-mutate"><span class="tp-no">↗</span><strong>Mutate~</strong><p>A related instrument for sound: grow a recording into new variations, draw its movement, and hear a one-minute study.</p></a>
-      </div>
 
       <div class="news-group">
         <div class="sec-head" style="padding:34px 0 16px"><h2>SIGNAL CULTURE MODULAR APPS</h2><span class="idx">EXPERIMENTAL REAL-TIME VIDEO PROCESSING</span></div>
