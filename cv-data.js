@@ -591,6 +591,7 @@ window.CV = {
       id: "catalogs-press-publications",
       label: "CATALOGS, PRESS, & PUBLICATIONS",
       entries: [
+        { y: "2026", t: "Listening Garden :: Wild Grafting (Self Released)", d: "Album review by Will Wonks, Igloo Magazine, December 2, 2026.", u: "https://igloomag.com/reviews/listening-garden-wild-grafting", newsKind: "PRESS" },
         { y: "2026", t: "Cloud Control: Interactive Networks for Audio Visual Performance", d: "Interview with Sina Hickey with Hudson Mohawk Magazine, January 2026, Link." },
         { y: "2025", t: "Experimental Brazil", d: "Interview with Fabricio Estevam Mira, August 2025, Link." },
         { y: "2021", t: "Technology as a Creative Medium: Supporting artists who build and use tools to illuminate our world", d: "for release by the National Endowment for the Arts, publication is based upon findings from an arts and technology field scan conducted by the Arts Endowment in partnership with Ford Foundation and Knight Foundation, featuring write up about Not-A-Rutt-Etra Research, June 2021." },

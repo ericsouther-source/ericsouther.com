@@ -1315,11 +1315,12 @@
   function recentNewsFromCV(now,limit){
     var year=String(now.getFullYear()), entries=[];
     ["solo-two-person","selected-group","curation"].forEach(function(id){ entries=entries.concat(cvSection(id)); });
+    entries=entries.concat(cvSection("catalogs-press-publications").filter(function(entry){ return entry.newsKind==="PRESS"; }));
     return entries.map(function(entry){ return {entry:entry,dates:cvDateInfo(entry)}; })
       .filter(function(x){ return x.entry.y===year && x.dates && x.dates.end<now; })
       .sort(function(a,b){ return b.dates.end-a.dates.end; })
       .slice(0,limit)
-      .map(function(x){ return {when:cvWhen(x.dates),t:x.entry.t,v:x.entry.d,loc:"",link:"",kind:cvNewsKind(x.entry)}; });
+      .map(function(x){ return {when:cvWhen(x.dates),t:x.entry.t,v:x.entry.d,loc:"",link:x.entry.newsKind?(x.entry.u||""):"",kind:x.entry.newsKind||cvNewsKind(x.entry)}; });
   }
   function recentGrantsFromCV(limit){
     return cvSection("grants-awards")
